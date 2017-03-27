@@ -1,3 +1,4 @@
+![](src="http://gogridy.com/wp-content/uploads/2017/03/Logo-Gridy-orange.png")
 # 1.	App Gridy:
 ## a.	Khách hàng
 -	Login/Sign up bằng tài khoản mới, Gmail hoặc Facebook
