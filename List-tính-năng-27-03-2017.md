@@ -1,5 +1,5 @@
-1.	App Gridy:
-a.	Khách hàng
+# 1.	App Gridy:
+## a.	Khách hàng
 -	Login/Sign up bằng tài khoản mới, Gmail hoặc Facebook
 -	Định vị GPS vị trí của tài xế & trẻ
 -	Chọn điểm đón và điểm trả, xác định vị trí đường đi tối ưu từ điểm đón và điểm trả
@@ -13,7 +13,7 @@ a.	Khách hàng
 -	Giới thiệu cho bạn bè qua skype, zalo, SMS, email, facebook, linkedin, viber…
 -	Live chat
 -	Hướng dẫn sử dụng app
-b.	Tài xế
+## b.	Tài xế
 -	Login/Sign up bằng tài khoản mới, Gmail hoặc Facebook
 -	Thông báo có khách hàng đang cần chở (có thể chấp nhận hoặc từ chối)
 -	Hiển thị vị trí đón trẻ trên bản đồ, số điện thoại của khách hàng để liên hệ
@@ -22,13 +22,13 @@ b.	Tài xế
 -	Push Notification về các sự kiện của Gridy
 -	Live chat
 -	Affiliate MKT: giới thiệu tài xế mới
-c.	Admin
+## c.	Admin
 -	Tất cả thông tin về tài xế
 -	Tất cả thông tin về khách hàng + trẻ
 -	Lịch sử toàn bộ chuyến đi (hoàn thành/không hoàn thành kèm lý do) + cước phí + phân chia ngân sách cho tài xế)
 -	Bộ lọc khách hàng: Trên 50% lộ trình, còn lại 20% lộ trình, đã hết lộ trình
 -	Bộ lọc tài xế: chưa chạy chuyến nào, điểm đánh giá trung bình cao/thấp
 -	Live chat
-2.	Website: (tính sau)
+# 2.	Website: (tính sau)
 
 
