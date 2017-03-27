@@ -13,7 +13,7 @@
 -	Giới thiệu cho bạn bè qua skype, zalo, SMS, email, facebook, linkedin, viber…
 -	Live chat
 -	Hướng dẫn sử dụng app
-##b.	Tài xế
+## b.	Tài xế
 -	Login/Sign up bằng tài khoản mới, Gmail hoặc Facebook
 -	Thông báo có khách hàng đang cần chở (có thể chấp nhận hoặc từ chối)
 -	Hiển thị vị trí đón trẻ trên bản đồ, số điện thoại của khách hàng để liên hệ
@@ -24,7 +24,7 @@
 -	Affiliate MKT: giới thiệu tài xế mới
 -	Nút xác nhận tài xế đã đến điểm đón (để cho phép hiện lịch trình quãng đường đi và giá cước trên tài khoản của tài xế)
 
-##c.	Admin
+## c.	Admin
 -	Tất cả thông tin về tài xế
 -	Tất cả thông tin về khách hàng + trẻ
 -	Lịch sử toàn bộ chuyến đi (hoàn thành/không hoàn thành kèm lý do) + cước phí + phân chia ngân sách cho tài xế)
